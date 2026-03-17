@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>SolarTech Energía</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#eef3f7;
+animation: aparecer 1s;
+}
+
+@keyframes aparecer{
+from{opacity:0}
+to{opacity:1}
+}
+
+header{
+background:linear-gradient(90deg,#ffb300,#ff6f00);
+color:white;
+text-align:center;
+padding:40px;
+}
+
+nav{
+background:#222;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffb300;
+}
+
+.banner{
+background:url("https://images.unsplash.com/photo-1509395176047-4a66953fd231") center/cover;
+height:350px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+font-weight:bold;
+text-shadow:3px 3px 10px black;
+}
+
+section{
+padding:40px;
+}
+
+h2{
+text-align:center;
+color:#333;
+}
+
+.grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+background:white;
+width:260px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+text-align:center;
+transition:transform .3s, box-shadow .3s;
+}
+
+.card:hover{
+transform:scale(1.08);
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:60px;
+font-size:22px;
+text-align:center;
+}
+
+.numero{
+font-size:40px;
+color:#ff6f00;
+font-weight:bold;
+}
+
+button{
+background:#ff6f00;
+color:white;
+border:none;
+padding:12px 20px;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#ffb300;
+}
+
+.info{
+display:none;
+max-width:700px;
+margin:auto;
+text-align:center;
+font-size:18px;
+margin-top:20px;
+}
+
+.galeria{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.galeria img{
+width:280px;
+border-radius:10px;
+transition:transform .3s;
+}
+
+.galeria img:hover{
+transform:scale(1.1);
+}
+
+.contacto{
+background:#222;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>SolarTech Energía</h1>
+<p>Reparación y mantenimiento de paneles solares</p>
+</header>
+
+<nav>
+<a href="#empresa">Empresa</a>
+<a href="#servicios">Servicios</a>
+<a href="#estadisticas">Estadísticas</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<div class="banner">
+Energía Solar Inteligente
+</div>
+
+<section id="empresa">
+
+<h2>Sobre la Empresa</h2>
+
+<p style="max-width:800px;margin:auto;text-align:center;font-size:18px;">
+SolarTech Energía es una empresa ubicada en Veracruz dedicada a la reparación,
+mantenimiento e instalación de sistemas de energía solar para hogares y empresas.
+Nuestro objetivo es mejorar la eficiencia energética utilizando tecnología limpia.
+</p>
+
+<div style="text-align:center;">
+<button onclick="mostrarInfo()">Conocer más</button>
+</div>
+
+<div class="info" id="infoExtra">
+<p>
+Nuestra empresa trabaja con técnicos especializados en diagnóstico de fallas,
+mantenimiento preventivo, limpieza de paneles solares y optimización del sistema
+fotovoltaico para obtener el máximo rendimiento energético.
+</p>
+</div>
+
+</section>
+
+<section id="servicios">
+
+<h2>Nuestros Servicios</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Reparación</h3>
+<p>Solución de fallas en paneles solares e inversores.</p>
+</div>
+
+<div class="card">
+<h3>Mantenimiento</h3>
+<p>Revisión completa del sistema solar.</p>
+</div>
+
+<div class="card">
+<h3>Limpieza</h3>
+<p>Limpieza profesional que mejora la eficiencia.</p>
+</div>
+
+<div class="card">
+<h3>Instalación</h3>
+<p>Instalación de sistemas solares para hogares.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="estadisticas">
+
+<h2>Nuestros Resultados</h2>
+
+<div class="stats">
+
+<div>
+<div class="numero">250+</div>
+<p>Paneles Reparados</p>
+</div>
+
+<div>
+<div class="numero">120</div>
+<p>Clientes</p>
+</div>
+
+<div>
+<div class="numero">5</div>
+<p>Años de Experiencia</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Galería</h2>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+<img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b">
+<img src="https://images.unsplash.com/photo-1584277261846-c6a1672ed979">
+
+</div>
+
+</section>
+
+<section class="contacto" id="contacto">
+
+<h2>Contacto</h2>
+
+<p><strong>Empresa:</strong> SolarTech Energía</p>
+<p><strong>Teléfono:</strong> 229 498 2156</p>
+<p><strong>Ciudad:</strong> Veracruz, Veracruz</p>
+
+</section>
+
+<footer>
+<p>© 2026 SolarTech Energía | Energía limpia para el futuro</p>
+</footer>
+
+<script>
+
+function mostrarInfo(){
+let info = document.getElementById("infoExtra");
+
+if(info.style.display === "block"){
+info.style.display = "none";
+}else{
+info.style.display = "block";
+}
+
+}
+
+</script>
+
+</body>
+</html>
